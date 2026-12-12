@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+    {% load static %}
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}">
+      <link rel="stylesheet" href="{% static 'css/all.css' %}">
+    <script src="{% static 'js/bootstrap.js' %}"></script>
+  
+    <style>
+        .h{
+            min-height: 50px;
+        }
+        .t a{
+        text-align: right;
+          text-decoration: none;
+          color: white;
+          line-height: 50px;
+      margin-right: 20px;
+        }
+       
+    
+      img{
+        height: 400px;
+        object-fit: cover;
+      }
+      .b{
+       
+          background:linear-gradient(rgba(0, 0, 0, .45)), url("{% static 'images/home.jpg.jpg' %}"); 
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+      }
+      .fa-s{
+        background: navy;
+        color: white;
+        height: 40px;
+        width: 40px;
+        text-align: center;
+        line-height: 40px;
+      
+
+      }
+      .color1{
+        background: navy;
+      }
+      .m{
+        height: 200px;
+        object-fit: cover;
+        
+      }
+      .im{
+        height: 100px;
+      }
+
+      /* data css */
+
+/* .data {
+    background: navy;
+    
+    padding: 15px 5%;
+     display: flex;
+     justify-content: space-between; 
+    align-items: center;
+    color: white;
+    float: left;
+    
+   white-space: nowrap;
+
+} */
+ .out{
+    padding-top: 20px;
+     padding-left: 150px; 
+      background: navy;
+      height: 100px;
+      color: white;
+       padding: 15px 5%;
+    
+} 
+ .col1{
+    background-color: rgb(137, 172, 243);
+ }
+
+
+
+.company-logo {
+    height: 100px;
+    object-fit: contain;
+    padding: 15px;
+}
+
+
+.company-logo {
+    height: 100px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    overflow: hidden;
+  
+}
+
+
+.company {
+    width: 150px;
+    height: 120px;
+    object-fit: contain;
+}
+      
+      /* data css end */
+      /* contact */
+     .right-border {
+    border-right: 1px solid #ccc;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+textarea {
+    resize: none;
+}
+
+      /* contact */
+      
+    </style>
+</head>
+<body>
+<div class="container-fluid  h ">
+    <div class="row t" >
+        <div class="col-sm-10 fs-2" style="color: navy;">
+       <b> Career</b> <b class=" text-light fs-3"><i class="fa-solid fa-laptop" style="color: navy;"></i></b>
+         </div>
+         <div class="col-sm-2">
+              {% if request.session.email %}   
+           <b> {{request.session.uname}} </b>
+             <img src=" {{request.session.upic}}" class=" border border-1 border-dark rounded-5 my-2 p-1 " style="height: 40px; width: 40px;" >
+              
+             {% endif %}
+            </div>
+        </div>
+        <div class="row t " style="background: navy; margin-left: 90px; margin-right: 90px;">
+        <div class="col-sm-12 text-center">
+            <a href="/index/"> <i class="fa-solid fa-home"></i> HOME</a>
+            <a href="/about/"> <i class="fa-solid fa-circle-info"></i> ABOUT US</a>
+            <a href="/internship/"> <i class="fa-solid fa-user-graduate"></i> INTERNSHIP</a>
+            <a href="/job/"> <i class="fa-solid fa-briefcase"></i> JOBS/PLacement</a>
+            <a href="/company/"> <i class="fa-solid fa-building"></i> COMPANIES</a>
+            <a href="/student/"> <i class="fa-solid fa-user"></i> STUDENTS</a>
+           <!--<a href="/contact/"> <i class="fa-solid fa-envelope"></i> CONTACT US</a>--> 
+            <a href="/login/"> <i class="fa-solid fa-right-to-bracket"></i> LOGIN</a>
+           <select class="resources-select" onchange="if(this.value) window.location.href=this.value">
+            <option>RESOURCES</option>
+            <option value="{%url 'job'%}"><li><i class="fa-solid fa-briefcase">Job</i></li></option>
+            <option value="{%url 'company'%}">Company</option>
+            <option value="{%url 'student'%}">Student</option>
+
+             </select>
+    
+            <!-- <a href=""> <i class="fa-solid fa-user-plus"></i> REGISTRATION</a> -->
+        </div>
+       </div>
+   
+<!--  -->
+<!-- <div class="row">
+    <div class="col-12 b">
+   
+        <div class="text-light py-5 mt-5 ms-3 im">
+        <span class=" h1">Transform Your Future With <br>Top IT Opportunities</span>
+        <p class="">Explore top industrial Training(IT)placements with leading Nigerian Startups and <br> take your career to the next level</p>
+        </div>
+    </div>
+</div> -->
+<!--  -->
+ {% block xyz %}
+
+
+{% endblock  %}
+
+<!-- start footer -->
+<div class="row  text-light my-3  ps-5 pt-3" style="background: navy;">
+    <div class="col-sm-3">
+        <h2 >hello</h2>
+
+        <p>We create modern websites and web solutions for a better digital  future.</p>
+        <p>
+            <i class="fa-solid fa-facebook border border-1 p-2 rounded-circle"></i>
+            <i class="fa-solid fa-whatsapp border border-1 p-2 rounded-circle"></i>
+            <i class="fa-solid fa-home border border-1 p-2 rounded-circle"></i>
+        </p>
+        <!-- <ul>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+        </ul> -->
+    </div>
+    <div class="col-sm-3">
+         <h2 >Quick Links</h2>
+        <ul>
+            <li>Home</li>
+            <li>About Us</li>
+            <li>Services</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+    <div class="col-sm-3">
+         <h2 >Our Services</h2>
+        <ul>
+            <li>Web Development</li>
+            <li>Web Design</li>
+            <li>E-commerce</li>
+            <li>SEO</li>
+        </ul>
+    </div>
+     <div class="col-sm-3">
+         <h2 >Contact Us </h2>
+        <ul>
+            <li>123 Main Street Amethi,UP-227405</li>
+            <li>+91-9058875983</li>
+            <li>career@gmail.com</li>
+            
+        </ul>
+    </div>
+</div>
+
+</div>
+<!-- end footer -->
+</body>
+</html>

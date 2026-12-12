@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block xyz %}
+<div class="continer mt-5 p-2">
+    <center>
+    <div class=" " style="width: 1000px;  ">
+         
+        <div class="row p-2 ">
+          
+            <div class="col-5 mt-2 p-2 card">
+                   <h3 style=" margin: 15px;"><b>Register</b></h3>
+               
+              <form  method="post" enctype="multipart/form-data" > 
+                {% csrf_token %}
+                  <input type="text" placeholder="Name" class="form-control" style="background: #f1f3f5;" name="name" id=""> <br>
+                  <input type="number" placeholder="Mobile" class="form-control" style="background-color: #f1f3f5;" name="mobile" id=""> <br>
+                  <input type="email" placeholder="Email" class="form-control" style="background: #f1f3f5;" name="email" id=""> <br>
+                  <input type="password" placeholder="Password" style="background: #f1f3f5;" class="form-control" name="password" id=""> <br>
+                  <input type="file" class="form-control" style="background: #f1f3f5;"  name="pic" id=""> <br>
+                  <textarea name="text" class="form-control" placeholder="Address" style="background: #f1f3f5; resize: none;" name="address" id=""></textarea>
+                  
+                  <button class="btn   mt-3" style="margin-right: 250px; color: white; background: orangered;">Register Now</button>
+                   <p class="m-0 d-flex"><a href="##">Not Register ? Register Now</a></p>
+                  
+
+              </form>
+            </div>
+            <div class="col-7 ">
+                <img src="{% static 'images/img.jpg' %}" height="" width="500px" class="m-3" style="object-fit: cover;" alt="">
+            </div>
+            
+        </div>  
+        
+    </div>
+    </center>
+    
+</div>
+{% endblock %}

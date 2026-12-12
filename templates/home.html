@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+    {% load static %}
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}">
+      <link rel="stylesheet" href="{% static 'css/all.css' %}">
+    <script src="{% static 'js/bootstrap.js' %}"></script>
+  
+    <style>
+        .h{
+            min-height: 50px;
+        }
+        .t a{
+        text-align: right;
+          text-decoration: none;
+          color: white;
+          line-height: 50px;
+      margin-right: 20px;
+        }
+       
+    
+      img{
+        height: 400px;
+        object-fit: cover;
+      }
+      .b{
+       
+          background:linear-gradient(rgba(0, 0, 0, .45)), url("{% static 'images/home.jpg.jpg' %}"); 
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+      }
+      .fa-s{
+        background: navy;
+        color: white;
+        height: 40px;
+        width: 40px;
+        text-align: center;
+        line-height: 40px;
+      
+
+      }
+      .color1{
+        background: navy;
+      }
+      .m{
+        height: 200px;
+        object-fit: cover;
+        
+      }
+      .im{
+        height: 100px;
+      }
+
+ .out{
+    padding-top: 20px;
+     padding-left: 150px; 
+      background: navy;
+      height: 100px;
+      color: white;
+       padding: 15px 5%;
+    
+} 
+ 
+      
+      
+    </style>
+</head>
+<body>
+<div class="container-fluid  h ">
+    <div class="row t" style="background: navy;">
+        <div class="col-1 text-light">
+        Career <b class=" text-light fs-5"><i class="fa-solid fa-laptop"></i></b>
+        </div>
+
+
+
+        <!--navbar start-->
+        <div class="col-11 ">
+            <a href=""> <i class="fa-solid fa-home"></i> HOME</a>
+            <a href="user/about/"> <i class="fa-solid fa-circle-info"></i> ABOUT</a>
+        
+            <a href=""> <i class="fa-solid fa-briefcase"></i> JOBS/PLacement</a>
+            <a href=""> <i class="fa-solid fa-building"></i> COMPANIES</a>
+            <a href=""> <i class="fa-solid fa-user"></i> STUDENTS</a>
+            <a href=""> <i class="fa-solid fa-envelope"></i> CONTACT US</a>
+            <a href=""> <i class="fa-solid fa-right-to-bracket"></i> LOGIN</a>
+            <a href=""> <i class="fa-solid fa-user-plus"></i> REGISTRATION</a>
+        <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="resourcesDropdown"
+       role="button"
+       data-bs-toggle="dropdown"
+       aria-expanded="false">
+        <i class="fa fa-book"></i> RESOURCES
+    </a>
+
+    <ul class="dropdown-menu" aria-labelledby="resourcesDropdown">
+        <li>
+            <a class="dropdown-item" href="#">Study Material</a>
+        </li>
+        <li>
+            <a class="dropdown-item" href="#">Interview Questions</a>
+        </li>
+        <li>
+            <a class="dropdown-item" href="#">Resume Builder</a>
+        </li>
+        <li>
+            <a class="dropdown-item" href="#">Career Guidance</a>
+        </li>
+        <li>
+            <a class="dropdown-item" href="#">FAQs</a>
+        </li>
+    </ul>
+</li>
+            
+            
+        </div>
+        <!--navbar end-->
+       
+    </div>
+<!--  -->
+<div class="row">
+    <div class="col-12 b">
+   
+        <div class="text-light py-5 mt-5 ms-3 im">
+        <span class=" h1">Transform Your Future With <br>Top IT Opportunities</span>
+        <p class="">Explore top industrial Training(IT)placements with leading Nigerian Startups and <br> take your career to the next level</p>
+        </div>
+    </div>
+</div>
+<!--  -->
+<!-- data services start -->
+
+
+<div class="row out">
+    <div class="col-3 " style="text-align: center; border-right: 1px solid white;">
+         <i class="fa-solid fa-user-graduate"></i>
+        <h5>500+</h5> 
+            <p>Students Placed</p>
+    </div>
+    <div class="col-3 " style="text-align: center; border-right: 1px solid white;">
+         <i class="fa-solid fa-user-graduate"></i>
+        <h5>500+</h5> 
+            <p>Students Placed</p>
+    </div>
+   <div class="col-3 " style="text-align: center; border-right: 1px solid white;">
+         <i class="fa-solid fa-user-graduate"></i>
+        <h5>500+</h5> 
+            <p>Students Placed</p>
+    </div>
+   <div class="col-3 " style="text-align: center; ">
+         <i class="fa-solid fa-user-graduate"></i>
+        <h5>500+</h5> 
+            <p>Students Placed</p>
+    </div>
+</div>
+     
+
+
+<!-- data services end -->
+
+<!--start services  -->
+<div class="container">
+<div class="row py-3">
+    <div class="col">
+         <p class="text-center " style="font-size: 30px;"><b>Our services</b></p> 
+        <div class="row py-3">
+             <!-- card start -->
+            <div class="col-3 ">
+                <a href="about">
+                   
+                    <div class="card shadow-lg mx-auto text-center rounded-3 border border-0">
+                        <div class="py-3">
+                            <i class="fa-solid fa-user  rounded-4 fa-s border"></i>
+                        </div>
+                        <h5 class="py-2">Internship Program</h5>
+                     <p>e ut mogit rerum. Possimus sapiente porro officia eum t.</p>
+                    </div>
+                </a>
+            </div>
+
+             <div class="col-3">
+                <a href="about">
+                   
+                    <div class="card shadow-lg mx-auto text-center rounded-3 border border-0">
+                        <div class="py-3">
+                            <i class="fa-solid fa-user  rounded-4 fa-s   border"></i>
+                        </div>
+                        <h5 class="py-2">Job Placement</h5>
+                     <p>e ut mogit rerum. Possimus sapiente porro officia eum t.</p>
+                    </div>
+                </a>
+            </div>
+            
+             <div class="col-3">
+                <a href="about">
+                   
+                    <div class="card shadow-lg mx-auto text-center rounded-3 border border-0">
+                        <div class="py-3">
+                            <i class="fa-solid fa-user  rounded-4 fa-s border"></i>
+                        </div>
+                        <h5 class="py-2">Top Companies</h5>
+                     <p>e ut mogit rerum. Possimus sapiente porro officia eum t.</p>
+                    </div>
+                </a>
+            </div>
+
+             <div class="col-3">
+                <a href="about">
+                   
+                    <div class="card shadow-lg mx-auto text-center rounded-3 border border-0">
+                        <div class="py-3">
+                            <i class="fa-solid fa-user  rounded-4 fa-s  border"></i>
+                        </div>
+                        <h5 class="py-2">Student Success</h5>
+                     <p>e ut mogit rerum. Possimus sapiente porro officia eum t.</p>
+                    </div>
+                </a>
+            </div>
+
+           
+
+                <!-- card end -->
+        </div>
+
+    </div>
+</div>
+</div>
+<!--end services  -->
+
+<!-- about start -->
+
+<div class="container">
+    <div class="row" style="height: 200px ; background: #fff;">
+        <div class="col-5 ">
+            <div>
+                <img src="{% static 'images/img.jpg' %}" class="w-100 m">
+            </div>
+        </div>
+        <div class="col-7 pt-3  bg-light">
+            <p class="p-0"><b class="" style="font-size: 30px;">About Us</b><br>Hello everyone my self Arya Singh.I am CSE second year student from GGP Amethi.I have completed my summer traning at Techpile Technology</p>
+              <a href=""> <input type="submit" class="btn" style="background: navy; color: white; width: 150px;" value="Learn More" name="" id=""></a>
+        </div>
+    </div>
+    <div class="row py-4  ">
+        <div class="col-6 mx-auto  card shadow-lg text-center rounded-3 border border-0 ">
+            <p class="h3" style="color: blue;">Our Story</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates accusamus expedita iste reprehenderit consectetur doloribus incidunt, recusandae in. Minus veniam natus dolorem esse, neque quo delectus asperiores dolores mollitia quos?</p>
+        </div>
+        <div class="col-6 mx-auto card shadow-lg text-center rounded-3 border border-0  ">
+            <p class="h3" style="color: blue;">Our Vision</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam voluptatibus architecto cupiditate sit impedit molestias excepturi fuga quo debitis rerum officiis distinctio similique voluptates, quisquam enim? Eaque autem ullam provident!</p>
+        </div>
+    </div>
+</div>
+
+
+<!-- about end -->
+{% block xyz %}
+
+
+{% endblock  %}
+
+
+ <!-- popular opportunities start -->
+
+<div class="container">
+     <p class="text-center " style="font-size: 30px;"><b>Popular Opportunities</b></p> 
+    <div class="row">
+    <div class="col-3 py-3 " >
+                    <div class="card shadow-lg mx-auto text-center rounded-3 border border-0">
+                         <img src="{% static 'images/img.jpg' %}" class="rounded-3 im" alt="">
+                    </div>
+            </div>
+    
+     <div class="col-3 py-3 " >
+                    <div class="card shadow-lg mx-auto text-center rounded-3 border border-0">
+                         <img src="{% static 'images/img.jpg' %}" class="rounded-3 im" alt="">
+                    </div>
+            </div>
+   
+     <div class="col-3 py-3 " >
+                    <div class="card shadow-lg mx-auto text-center rounded-3 border border-0">
+                         <img src="{% static 'images/img.jpg' %}" class="rounded-3 im" alt="">
+                    </div>
+            </div>
+    
+     <div class="col-3 py-3 ">
+                    <div class="card shadow-lg mx-auto text-center rounded-3 border border-0">
+                         <img src="{% static 'images/img.jpg' %}" class="rounded-3 im" alt="">
+                    </div>
+            </div>
+    </div>
+</div>
+ <!-- popular opportunities end -->
+<!-- start footer -->
+<div class="row bg-dark text-light my-3 ">
+    <div class="col-4">
+        <h2>hello</h2>
+        <ul>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+        </ul>
+    </div>
+    <div class="col-4">
+         <h2>hello</h2>
+        <ul>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+        </ul>
+    </div>
+    <div class="col-4">
+         <h2>hello</h2>
+        <ul>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+            <li>GNFJOUG</li>
+        </ul>
+    </div>
+</div>
+
+</div>
+<!-- end footer -->
+</body>
+</html>

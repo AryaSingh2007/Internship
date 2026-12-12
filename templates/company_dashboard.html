@@ -1,0 +1,139 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block xyz %}
+<div class="container my-3">
+    <!-- type of company start -->
+    <div class="row rounded-3 p-2" >
+        <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+           
+            <p style="color: navy;" > <b>Startup</b></p>
+            </div>
+        </div>
+    </div>
+        <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+            
+            <p style="color: navy;" > <b>FinTech</b></p>
+            </div>
+        </div>
+    </div>
+         <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+           
+            <p style="color: navy;" > <b>IIT & Software</b></p>
+            </div>
+        </div>
+    </div>
+         <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+          
+            <p style="color: navy;" > <b>IIT & Software</b></p>
+            </div>
+        </div>
+    </div>
+         <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+           
+            <p style="color: navy;" > <b>IIT & Software</b></p>
+            </div>
+        </div>
+    </div>
+          <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+           
+            <p style="color: navy;" > <b>IIT & Software</b></p>
+            </div>
+        </div>
+    </div>
+     </div>
+     <!-- type of company end -->
+
+     <!-- start card -->
+    <div class="row">
+        <div class="col-4 m-3 ">
+            <div class="card ">
+           
+            
+            </div>
+        </div>
+        
+    </div>
+
+     <!-- end card -->
+<!-- start company name -->
+ <div class="row">
+    {% for x in getdata  %}
+    <div class="col-md-4">
+            <div class="card p-3">
+
+                <img src="/{{x.logo}}"
+                     class="company-logo"
+                     alt="TCS">
+
+                <h4 class="mt-3">{{x.company_name}}</h4>
+
+                <p class="m-0"><i class="fa-solid fa-envelope"></i> {{x.email}}</p>
+             
+                <p class="m-0"><i class="fa-solid fa-globe"></i><a href="https://www.tcs.com"> {{x.website}}</a></p>
+                <p class="m-0"><i class="fa-solid fa-location"></i>{{x.location}}</p>
+                 
+               <p><i class="fa-solid fa-file-lines"></i> {{x.description}} </p>
+
+                <button class="btn "  style="background: navy; color: white;">
+                    View Company
+                </button>
+
+            </div>
+        </div>
+        {% endfor %}
+        <!-- <div class="col-md-4">
+            <div class="card p-3">
+
+                <img src="{% static 'images/company_logo.jpg' %}"
+                     class="company-logo"
+                     alt="TCS">
+
+                <h4 class="mt-3">TCS</h4>
+
+                <p class="m-0">IT Services</p>
+                <p class="m-0"> Bengaluru</p>
+                <p>Full Time / Internship</p>
+
+                <button class="btn " style="background: navy; color: white;" >
+                    View Company
+                </button>
+
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card p-3">
+
+                <img src="{% static 'images/company_logo.jpg' %}"
+                     class="company-logo"
+                     alt="TCS">
+
+                <h4 class="mt-3">TCS</h4>
+
+                <p class="m-0">IT Services</p>
+                <p class="m-0"> Bengaluru</p>
+                <p>Full Time / Internship</p>
+
+                <button class="btn " style="background: navy; color: white;">
+                    View Company
+                </button>
+
+            </div>
+        </div> -->
+  </div>
+<!-- end company name -->
+
+
+</div>
+{% endblock  %}

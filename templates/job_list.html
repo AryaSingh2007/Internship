@@ -1,0 +1,88 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block xyz %}
+<!-- start type of job -->
+  <div class="container">
+    <div class="row rounded-3 my-3" >
+      <div class="col-sm-2 my-3">
+         <div class="card w-25% text-center  ">
+            <div class=" py-2 ">
+            <p style="color: navy;" > <b>Front End <br> Developer Jobs</b></p>
+            </div>
+        </div>
+    </div>
+     <div class="col-sm-2 my-3">
+         <div class="card w-25% text-center  ">
+            <div class=" py-2 ">
+            <p style="color: navy;" > <b>Full Stack <br> Developer Jobs</b></p>
+            </div>
+        </div>
+    </div>
+     <div class="col-sm-2 my-3">
+         <div class="card w-25% text-center  ">
+            <div class=" py-2 ">
+            <p style="color: navy;" > <b> Engineering<br> Manager Jobs</b></p>
+            </div>
+        </div>
+    </div>
+     <div class="col-sm-2 my-3">
+         <div class="card w-25% text-center  ">
+            <div class=" py-2 ">
+            <p style="color: navy;" > <b>Front End <br> Developer Jobs</b></p>
+            </div>
+        </div>
+    </div>
+     <div class="col-sm-2 my-3">
+         <div class="card w-25% text-center  ">
+            <div class=" py-2 ">
+            <p style="color: navy;" > <b>Front End <br> Developer Jobs</b></p>
+            </div>
+        </div>
+    </div>
+     <div class="col-sm-2 my-3">
+         <div class="card w-25% text-center">
+            <div class=" py-2 ">
+            <p style="color: navy;" > <b>Front End <br> Developer Jobs</b></p>
+            </div>
+        </div>
+    </div>
+    </div>
+  </div>
+  <!-- end type of job -->
+
+  <!-- start job card -->
+   <div class="container ">
+  
+    <!--  -->
+    <div class="row  ms-3 "> 
+   {% for x in getdata %}
+    <div class="col-4  ms-5 m-3" > 
+         <div class="card">
+            <img src="/{{x.logo}}" class="card-img-top company-logo" alt="Wipro">
+            <div class="card-body">
+                <p class="m-0 fs-5"> <b>{{x.job_title}}</b>
+                <p>{{x.company_name}}</p>
+                <p>
+                    <i class="fa-solid fa-location"></i> {{x.required_skills}} <br>
+                    <i class="fa-solid fa-location"></i> {{x.qualification}} <br>
+                   <i class="fa-solid fa-location"></i> {{x.experience}} <br>
+                   <i class="fa-solid fa-location"></i> {{x.salary}} <br>
+                  <i class="fa-solid fa-location"></i> {{x.location}} <br>
+                  <i class="fa-solid fa-location"></i> {{x.job_type}} <br>
+                  <i class="fa-solid fa-location"></i> {{x.last_date}} </p>
+                  <p class="m-0"> <small>{{x.description}} </small></p>
+               <button class="btn  text-light" style="background:navy;">Apply Now</button>
+            </div>
+            </div>
+        </div> 
+   {% endfor %}
+     </div>
+    <!--  -->
+       
+        <!-- </div> -->
+  </div> 
+    <!--  -->
+   <!-- </div> -->
+   </div>
+  <!-- end job card -->
+{% endblock xyz %}

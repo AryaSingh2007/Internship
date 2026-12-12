@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block xyz %}
+<div class="container">
+    <center>
+    <div class="card p-3 m-5 text-light " style="width: 500px; ">
+        <h3 class="text-dark"><b>Login </b></h3>
+        <b class="badge bg-success">{{msg}}</b>
+         <form  method="post" class="m-3">
+            {% csrf_token %}
+            <input type="email" class="form-control" name="email" id="email" placeholder="Enter your Email"> <br> 
+            <input type="password" class="form-control" name="password" id="password" placeholder="Enter your Password"> <br>
+            <p style="color: black; margin-left: 260px; "><b class="ms-5">Forget Password </b></p>
+            <input type="submit" class="form-control" name="" id="name" value="Login"
+             style="background: navy; color: white; text-align: center;" >
+        </div>
+        </div>
+    </form>
+    </div>
+   </center>
+</div>
+{% endblock %}
